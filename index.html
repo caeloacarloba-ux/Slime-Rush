@@ -625,6 +625,21 @@ function frame(ts){
   update(dt);draw();requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("Modo offline ativado"))
+      .catch(error => console.error("Erro offline:", error));
+  });
+}
 </script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("Modo offline ativado"))
+      .catch(error => console.error("Erro offline:", error));
+  });
+}
 </body>
 </html>
