@@ -1,0 +1,10 @@
+{
+  "name": "Slime Rush",
+  "short_name": "Slime Rush",
+  "description": "Jogue Slime Rush mesmo sem internet!",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#101010",
+  "icons": []
+}
