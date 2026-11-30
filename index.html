@@ -634,14 +634,10 @@ if ("serviceWorker" in navigator) {
   });
 }
 </script>
-<script>
+  <script>
 if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js")
-      .then(() => console.log("Modo offline ativado"))
-      .catch(error => console.error("Erro offline:", error));
-  });
+  navigator.serviceWorker.register("./sw.js");
 }
-</script>
+  </script>
 </body>
 </html>
